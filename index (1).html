@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JTB TIN Registration System</title>
+    <style>/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1b3d1b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center
+    overflow-x: none;
+    overflow-y: none;
+}
+
+/* Header */
+header {
+    width: 100%;
+    background-color: #144214;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Main Section */
+main {
+    text-align: center;
+    margin-top: 50px;
+}
+
+main h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+/* Circle buttons */
+.circle-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.circle-button {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+    text-decoration: none;
+    color: white;
+    margin-inline-start: 70px;
+}
+
+.circle-button:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* App download buttons */
+.app-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.app-buttons img {
+    height: 50px;
+    cursor: pointer;
+}
+
+@media(max-width: 800px) {
+    .circle-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}</style>
+</head>
+<body>
+    <header>
+        <img src="https://TIN.jtb.gov.ng/JBT%20Logo.png" alt="JTB Logo">
+        <h1>JOINT TAX BOARD</h1>
+    </header>
+
+    <main>
+        <h2>Welcome to JTB TIN Registration System</h2>
+
+        <div class="circle-container">
+            <a href="https://veriflcation.netlify.app" class="circle-button">TIN Verification Portal</a>
+            <a href="https://veriflcation.netlify.app" class="circle-button">Access TIN Registration System</a>
+            <a href="https://veriflcation.netlify.app" class="circle-button">Register For TIN (Non-Individual)</a>
+            <a href="https://veriflcation.netlify.app" class="circle-button">Register For TIN (Individual)</a>
+        </div>
+
+        <div class="app-buttons">
+            <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"></a>
+            <a href="#"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store"></a>
+        </div>
+    </main>
+</body>
+</html>
